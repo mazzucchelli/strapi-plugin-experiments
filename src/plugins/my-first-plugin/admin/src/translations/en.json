@@ -1,0 +1,7 @@
+{
+  "my-first-plugin.name": "My First Plugin",
+  "my-first-plugin.description": "This is your first Strapi plugin!",
+  "my-first-plugin.page.home.title": "Home page",
+  "my-first-plugin.page.login.title": "Login page",
+  "my-first-plugin.page.unauthorized.title": "Unauthorized page"
+}
