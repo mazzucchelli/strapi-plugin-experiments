@@ -4,8 +4,7 @@ export default [
     path: '/is-ee',
     handler: 'controller.isEE',
     config: {
-      policies: ['is-license-owner'],
-      //   auth: false,
+      auth: false,
     },
   },
 ];
